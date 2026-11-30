@@ -1,23 +1,25 @@
 
+<!-- ============== SANJAYRAHUL GITHUB PROFILE ============== -->
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Sanjayrahul%20S&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=DATA%20ANALYST%20%7C%20AI%2FML%20ENGINEER%20%7C%20DATA%20ENGINEERING&descSize=15&descAlignY=60&animation=fadeIn"/>
+<!-- ANIMATED HEADER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Sanjayrahul%20S&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=DATA%20ANALYST%20%7C%20AI%2FML%20ENGINEER%20%7C%20DATA%20ENGINEERING&descSize=15&descAlignY=60&animation=fadeIn" alt="Profile Banner"/>
 
-<br/>
+<!-- SINGLE PROFILE PHOTO -->
+<img src="https://avatars.githubusercontent.com/u/233217451?v=4" width="170" height="170" alt="Sanjayrahul Profile Photo"/>
 
-<img src="https://github.com/sanjayrahuls.png" width="160" height="160" alt="Sanjayrahul Profile Picture"/>
+<br/><br/>
 
-<br/>
-
-<a href="https://readme-typing-svg.demolab.com">
+<!-- TYPING ANIMATION -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Hey%2C+I'm+Sanjayrahul+%F0%9F%91%8B;Data+Analyst+%7C+AI%2FML+Engineer;B.Tech+Information+Technology+Student;Turning+Data+Into+Meaningful+Insights;Building+Intelligent+Real-World+Solutions" alt="Typing Animation"/>
-</a>
 
 <br/><br/>
 
 <a href="https://github.com/sanjayrahuls">
 <img src="https://komarev.com/ghpvc/?username=sanjayrahuls&style=for-the-badge&color=blue" alt="Profile Views"/>
 </a>
+
 <a href="https://github.com/sanjayrahuls?tab=followers">
 <img src="https://img.shields.io/github/followers/sanjayrahuls?style=for-the-badge&color=blue" alt="Followers"/>
 </a>
@@ -28,22 +30,22 @@
 
 ## 👨‍💻 About Me
 
-<img align="right" width="330" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="Coding Animation"/>
+<img align="right" width="300" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="Coding Animation"/>
 
-Hi! I'm **Sanjayrahul S**, a passionate Information Technology student interested in Data Analytics, Artificial Intelligence and Machine Learning.
+Hi! I'm **Sanjayrahul S**, an Information Technology student passionate about transforming raw data into meaningful insights and developing intelligent applications.
 
 - 🎓 B.Tech Information Technology (2024–2028)
 - 🏛️ Sri Krishna College of Engineering and Technology
 - 📍 Tamil Nadu, India 🇮🇳
-- 📊 Aspiring Data Analyst
-- 🤖 Exploring AI & Machine Learning
-- 🏗️ Learning Data Engineering
-- 🚀 Building practical technology projects
-- 🌍 Interested in international career opportunities
+- 📊 Data Analytics & Data Science
+- 🤖 Artificial Intelligence & Machine Learning
+- 🏗️ Exploring Data Engineering
+- 🚀 Building real-world technology projects
+- 🌍 Aspiring to work with global technology companies
 
 <br clear="right"/>
 
-### My Developer Mindset
+### 💡 My Developer Mindset
 
 ```python
 class Sanjayrahul:
@@ -51,7 +53,13 @@ class Sanjayrahul:
     def __init__(self):
         self.name = "Sanjayrahul S"
         self.role = "Aspiring Data & AI Professional"
-        self.languages = ["Python", "SQL", "Java"]
+
+        self.languages = [
+            "Python",
+            "SQL",
+            "Java"
+        ]
+
         self.interests = [
             "Data Analytics",
             "Machine Learning",
@@ -59,8 +67,15 @@ class Sanjayrahul:
             "Data Engineering"
         ]
 
+        self.current_focus = [
+            "Advanced SQL",
+            "Machine Learning",
+            "Data Visualization",
+            "Real-world Projects"
+        ]
+
     def motto(self):
-        return "Learn continuously. Build intelligently. Grow globally."
+        return "Learn. Build. Innovate. Grow Globally."
 
 me = Sanjayrahul()
 print(me.motto())
@@ -70,15 +85,15 @@ print(me.motto())
 
 ## 🛠️ Tech Stack
 
-### Programming Languages
+### 💻 Programming Languages
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python,java,html,css,mysql&theme=dark" alt="Programming Skills"/>
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,html,css,mysql&theme=dark" alt="Programming Languages"/>
 </p>
 
-### Data Analytics & Visualization
+### 📊 Data Analytics & Visualization
 
-<p align="left">
+<p>
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
@@ -86,17 +101,17 @@ print(me.motto())
 <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
 </p>
 
-### AI & Machine Learning
+### 🤖 AI & Machine Learning
 
-<p align="left">
+<p>
 <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
 <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
 </p>
 
-### Development Tools
+### ⚙️ Development Tools
 
-<p align="left">
+<p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,anaconda,linux&theme=dark" alt="Development Tools"/>
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
@@ -111,11 +126,12 @@ print(me.motto())
 <tr>
 <td width="50%" valign="top">
 
-### 💳 AI Loan Eligibility System
+### 💳 AI-Powered Loan Eligibility System
 
-An ML-powered application to evaluate loan eligibility using predictive models.
+An ML-powered application designed to evaluate loan eligibility using applicant information and predictive models.
 
-**Technologies:**
+**Tech Stack**
+
 Python · Pandas · Scikit-learn · Streamlit
 
 </td>
@@ -123,21 +139,24 @@ Python · Pandas · Scikit-learn · Streamlit
 
 ### ♿ Braille Buddy
 
-A smart Braille learning board with ESP32, touch sensors and audio feedback.
+A smart Braille learning board designed to improve accessibility through ESP32, touch sensors and audio feedback.
 
-**Technologies:**
+**Tech Stack**
+
 ESP32 · DFPlayer Mini · Touch Sensors
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
 ### 🛡️ CyberGuard Shield
 
-An AI-powered cyber threat detection platform for identifying suspicious activities.
+An AI-powered cyber threat detection platform designed to identify suspicious activities and support security monitoring.
 
-**Technologies:**
+**Tech Stack**
+
 Python · Machine Learning · Data Analytics
 
 </td>
@@ -147,7 +166,8 @@ Python · Machine Learning · Data Analytics
 
 A sensor-based system for real-time temperature monitoring and data analysis.
 
-**Technologies:**
+**Tech Stack**
+
 Python · IoT · Sensors · Embedded Systems
 
 </td>
@@ -157,7 +177,7 @@ Python · IoT · Sensors · Embedded Systems
 <div align="center">
 
 <a href="https://github.com/sanjayrahuls?tab=repositories">
-<img src="https://img.shields.io/badge/Explore%20All%20Projects-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
@@ -170,7 +190,7 @@ Python · IoT · Sensors · Embedded Systems
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=sanjayrahuls&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanjayrahuls&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanjayrahuls&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages"/>
 
 <br/><br/>
 
@@ -184,7 +204,7 @@ Python · IoT · Sensors · Embedded Systems
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sanjayrahuls&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sanjayrahuls&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Graph"/>
 
 </div>
 
@@ -226,17 +246,15 @@ Python · IoT · Sensors · Embedded Systems
 
 | Degree | Institution | Duration | Score |
 |---|---|---|---|
-| B.Tech IT | SKCET, Coimbatore | 2024–2028 | Pursuing |
-| Diploma IT | PSG Polytechnic College | 2022–2025 | 90% |
+| B.Tech Information Technology | SKCET, Coimbatore | 2024–2028 | Pursuing |
+| Diploma Information Technology | PSG Polytechnic College | 2022–2025 | 90% |
 | SSC | RKR GRKS Matric Higher Secondary School | Completed | — |
 
 ---
 
 ## 📚 Currently Learning
 
-<div align="center">
-
-| Domain | Focus Areas |
+| Domain | Learning Focus |
 |---|---|
 | 🐍 Python | Pandas, NumPy, Advanced Python |
 | 🗄️ SQL | Joins, CTEs, Window Functions |
@@ -246,16 +264,14 @@ Python · IoT · Sensors · Embedded Systems
 | ☁️ Cloud | AWS, BigQuery, Data Warehousing |
 | ⚙️ ML Engineering | MLflow, FastAPI, Deployment |
 
-</div>
-
 ---
 
-## 🎯 My Goals
+## 🎯 Career Goals
 
 - Build industry-level Data Analytics projects.
-- Master Python and SQL.
-- Develop end-to-end ML applications.
-- Learn Data Engineering technologies.
+- Strengthen Python and SQL skills.
+- Develop end-to-end Machine Learning applications.
+- Learn modern Data Engineering technologies.
 - Gain international internship experience.
 - Build a career in global technology companies.
 
@@ -290,3 +306,5 @@ Python · IoT · Sensors · Embedded Systems
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer&animation=fadeIn" alt="Footer Banner"/>
 
 </div>
+
+<!-- ============== END OF PROFILE README ============== -->
